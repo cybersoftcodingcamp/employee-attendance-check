@@ -15,7 +15,7 @@ st.title("Hệ Thống Tìm Kiếm Khuôn Mặt Tương Tự Với FAISS")
 
 # Sidebar cho cấu hình
 st.sidebar.header("Cấu Hình")
-dataset_path = './Dataset/Datasets'
+dataset_path = './Datasets'
 build_index = st.sidebar.button("Xây Dựng Index Từ Dataset")
 
 # Khởi tạo model
