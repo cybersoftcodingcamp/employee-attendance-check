@@ -1,0 +1,9 @@
+streamlit
+# pyngrok
+faiss-cpu
+facenet-pytorch
+pandas 
+# pillow
+tqdm 
+torchvision
+torch
